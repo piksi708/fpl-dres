@@ -1,5 +1,5 @@
 {
- "azurirano": "2026-12-03T21:23:57.593Z",
+ "azurirano": "2026-12-03T21:34:06.453Z",
  "demo": false,
  "liga": {
   "id": 1528780,
@@ -407,9 +407,9 @@
      "ukupno": 672
     },
     "13": {
-     "bodovi": 32,
+     "bodovi": 33,
      "minus": 0,
-     "ukupno": 704
+     "ukupno": 705
     }
    }
   },
@@ -479,9 +479,9 @@
      "ukupno": 725
     },
     "13": {
-     "bodovi": 45,
+     "bodovi": 46,
      "minus": 0,
-     "ukupno": 770
+     "ukupno": 771
     }
    }
   },
