@@ -111,7 +111,12 @@ if (tekuceKolo) {
       const sastav = await get(`${BASE}/entry/${ig.id}/event/${tekuceKolo}/picks/`);
       let bruto = 0;
       for (const p of sastav.picks) bruto += (bodoviFudbalera.get(p.element) ?? 0) * p.multiplier;
-      for (const s of sastav.automatic_subs || []) bruto += bodoviFudbalera.get(s.element_in) ?? 0;
+      // FPL u sastavu često već prebaci igrača koji je ušao sa klupe (množilac 1), pa ga ne smemo brojati dvaput.
+      // Bodove ulaska dodajemo samo ako je taj igrač u sastavu još vodjen kao rezerva (množilac 0).
+      for (const s of sastav.automatic_subs || []) {
+        const pik = sastav.picks.find((x) => x.element === s.element_in);
+        if (pik && pik.multiplier === 0) bruto += bodoviFudbalera.get(s.element_in) ?? 0;
+      }
       const minus = sastav.entry_history?.event_transfers_cost || 0;
       const bodovi = bruto - minus;
       const prethodni = ig.kola[tekuceKolo - 1]?.ukupno ?? 0;
