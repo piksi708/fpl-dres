@@ -1,5 +1,5 @@
 {
- "azurirano": "2026-12-29T20:50:42.561Z",
+ "azurirano": "2026-12-29T20:55:47.914Z",
  "demo": false,
  "liga": {
   "id": 1528780,
@@ -365,9 +365,9 @@
      "ukupno": 1034
     },
     "18": {
-     "bodovi": 7,
+     "bodovi": 14,
      "minus": 0,
-     "ukupno": 1041
+     "ukupno": 1048
     }
    }
   },
@@ -462,9 +462,9 @@
      "ukupno": 979
     },
     "18": {
-     "bodovi": 8,
+     "bodovi": 11,
      "minus": 0,
-     "ukupno": 987
+     "ukupno": 990
     }
    }
   },
@@ -559,9 +559,9 @@
      "ukupno": 996
     },
     "18": {
-     "bodovi": 4,
+     "bodovi": 11,
      "minus": 0,
-     "ukupno": 1000
+     "ukupno": 1007
     }
    }
   },
@@ -656,9 +656,9 @@
      "ukupno": 1002
     },
     "18": {
-     "bodovi": 10,
+     "bodovi": 12,
      "minus": 0,
-     "ukupno": 1012
+     "ukupno": 1014
     }
    }
   },
@@ -753,9 +753,9 @@
      "ukupno": 1012
     },
     "18": {
-     "bodovi": 12,
+     "bodovi": 16,
      "minus": 0,
-     "ukupno": 1024
+     "ukupno": 1028
     }
    }
   },
@@ -850,9 +850,9 @@
      "ukupno": 1019
     },
     "18": {
-     "bodovi": 11,
+     "bodovi": 15,
      "minus": 0,
-     "ukupno": 1030
+     "ukupno": 1034
     }
    }
   }
